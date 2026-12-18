@@ -1,5 +1,5 @@
 ---
-titulo: A Cheia
+titulo: Shay
 subtitulo: Batedora em primeiro estágio
 tipo: npc
 resumo: >-
@@ -13,7 +13,7 @@ ficha:
   - rotulo: Status
     valor: Aliada
 tags:
-  - A Cheia
+  - Shay
   - batedora
   - transmutação animal
   - Areinha
@@ -23,7 +23,7 @@ ordem: 6
 ---
 ## O começo do caminho
 
-A Cheia está no estágio inicial da transmutação. O mestre a descreveu como alguém que já tem algumas peças animalescas, mas que ainda lembra muito mais uma pessoa do que um bicho. Ela é a prova viva de que o processo tem graus.
+Shay está no estágio inicial da transmutação. O mestre a descreveu como alguém que já tem algumas peças animalescas, mas que ainda lembra muito mais uma pessoa do que um bicho. Ela é a prova viva de que o processo tem graus.
 
 Em Areinha, acompanhou Lagarto e Rafael na exploração das fazendas. Não há retrato dela no acervo; o registro visual é só a descrição da mesa.
 
