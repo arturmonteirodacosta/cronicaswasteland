@@ -1,5 +1,5 @@
 ---
-titulo: Nayadu
+titulo: Xamã
 subtitulo: O velho à beira do lago
 tipo: npc
 imagem: /assets/img/npcs/nayadu.webp
