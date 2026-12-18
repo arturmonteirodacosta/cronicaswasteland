@@ -1,0 +1,18 @@
+# Dependências e build
+node_modules/
+dist/
+.work/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Conteúdo privado da mesa — nunca deve ir para o repositório público
+# (a wiki publica crônicas editadas, não transcrições literais)
+content/sessoes/**/transcricao*.txt
+content/sessoes/**/transcricao*.md
+content/sessoes/**/audio/
+*.tmp

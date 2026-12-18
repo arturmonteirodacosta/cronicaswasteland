@@ -1,0 +1,17 @@
+{
+  "name": "cronicas-do-wasteland",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Wiki estática da campanha de RPG no universo Fallout.",
+  "packageManager": "pnpm@11.28.5",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "marked": "^16.0.0"
+  }
+}
